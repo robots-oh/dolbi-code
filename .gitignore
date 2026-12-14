@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+*.egg-info/
+
+# model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+data/model_weight/
+data/outputs/
+data/debug/
+debug/
+outputs/
+wandb/
+
+# FoundationPose build artifacts
+foundation_pose/mycpp/build/
+
+# dependencies cloned by install.sh
+third_party/PyRep/
+third_party/YARR/
+third_party/pytorch3d/
+third_party/sam3/
